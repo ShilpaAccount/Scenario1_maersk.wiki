@@ -13,4 +13,3 @@ Answer :
 ![image](https://user-images.githubusercontent.com/74064643/103258397-c5422080-4962-11eb-9850-2d66db3ba045.png)
 
 
-image
